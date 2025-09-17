@@ -1,0 +1,16 @@
+{
+    "name": "proyecto/soap-catalog-product",
+    "description": "Sistema de catálogo de productos con servicio SOAP",
+    "type": "project",
+
+    "require": {
+        "econea/nusoap": "^0.9.20"
+    },
+
+    "authors": [
+        {
+            "name": "Cristhian David Giraldo T.",
+            "email": "tapcrt@gmail.com"
+        }
+    ]
+}
